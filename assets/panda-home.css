@@ -1,0 +1,46 @@
+/* Home only: Panda Video ambassador */
+.panda-hero{background:radial-gradient(ellipse at 85% 12%,#167eea 0,transparent 56%),linear-gradient(125deg,#071b49 0%,#064ab8 60%,#1268db 100%);color:#fff;overflow:hidden}
+.panda-hero .container{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,5vw,70px);min-height:610px;padding-block:72px}
+.panda-hero h1{font-size:clamp(2.6rem,5.1vw,4.75rem);margin:0 0 23px;line-height:1.04;letter-spacing:-.05em}
+.panda-hero h1 small{display:block;font-size:.43em;letter-spacing:-.025em;font-weight:600;line-height:1.22;margin-top:12px;color:#d9edff}
+.panda-name{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:800;letter-spacing:.03em;color:#fff;margin-bottom:18px}
+.panda-hero .intro{color:#e7f2ff;font-size:1.12rem;max-width:610px}
+.panda-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.panda-actions .button{white-space:normal;text-align:center;line-height:1.25}
+.panda-hero .button.white{color:#0744a8}
+.panda-hero .button.outline{color:#fff;border-color:#b4d5ff}
+.panda-hero .button.outline:hover{background:#ffffff16}
+.panda-hero .mini-note{color:#d1e7ff;margin:25px 0 0}
+.panda-visual{position:relative;isolation:isolate;min-width:0}
+.panda-visual::before{content:"";position:absolute;inset:5% -12%;z-index:-1;border-radius:50%;background:#68baff;opacity:.19;filter:blur(35px)}
+.panda-player{padding:20px;background:#f8fbff;color:#0a2446;border:1px solid #c9e0ff;border-radius:26px;box-shadow:0 30px 70px #051b5155}
+.panda-player-head{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.72rem;font-weight:800;letter-spacing:.09em;color:#365c96;margin-bottom:17px}
+.panda-player-head .dots{flex-shrink:0}
+.panda-screen{min-height:235px;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(circle at 70% 20%,#298df9,#123c8a 65%,#081d4c);padding:24px;color:white;text-align:center}
+.panda-play{display:grid;place-items:center;gap:12px;font-size:1.02rem;max-width:260px;font-weight:700}
+.panda-play svg{width:64px;height:64px;filter:drop-shadow(0 7px 16px #001a5466)}
+.panda-screen::after{content:"";position:absolute;height:4px;left:20px;right:20px;bottom:14px;border-radius:5px;background:linear-gradient(90deg,#8fd1ff 36%,#ffffff45 36%)}
+.panda-profile{display:flex;align-items:center;gap:13px;margin:18px 0 15px}
+.panda-profile img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:none;border:2px solid #d5e7fc}
+.panda-profile strong,.panda-profile small{display:block;line-height:1.4}
+.panda-profile small{font-size:.78rem;color:#526b87}
+.panda-tags{display:flex;gap:6px;flex-wrap:wrap}
+.panda-tags span{font-size:.7rem;font-weight:750;color:#164783;background:#e7f1ff;border-radius:7px;padding:6px 9px}
+.panda-section{padding:72px 0;background:linear-gradient(180deg,#eef6ff,#fff);scroll-margin-top:95px}
+.panda-section .section-head{max-width:790px;margin-bottom:32px}
+.panda-section .section-head p{max-width:750px}
+.panda-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.panda-feature{padding:23px;background:#fff;border:1px solid #dce9fa;border-radius:18px;box-shadow:0 8px 24px #0b3b6b08}
+.panda-feature .panda-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#e5f0ff;color:#0758d4;margin-bottom:20px}
+.panda-icon svg{width:25px;height:25px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.panda-feature h3{margin-bottom:12px;font-size:1.22rem}
+.panda-feature p{font-size:.91rem;margin:0}
+.panda-callout{margin-top:24px;padding:26px 30px;border-radius:20px;background:#0b367e;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.panda-callout h3{font-size:1.45rem;margin-bottom:9px}
+.panda-callout p{color:#dbeaff;margin:0}
+.panda-callout .button{white-space:normal;flex:none;max-width:100%;text-align:center}
+.panda-trademark{font-size:.76rem;color:#c6d6e9;margin:18px 0 0}
+.panda-hero a:focus-visible,.panda-callout a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:900px){.panda-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.panda-hero .container{gap:30px;min-height:0}.panda-callout{align-items:flex-start;flex-direction:column}}
+@media(max-width:730px){.panda-hero .container{grid-template-columns:1fr;padding-block:52px;gap:32px}.panda-hero h1{font-size:clamp(2.5rem,9vw,3.8rem)}.panda-visual{max-width:520px;width:100%;margin:auto}.panda-section{padding:48px 0}.panda-screen{min-height:200px}}
+@media(max-width:480px){.panda-feature-grid{grid-template-columns:1fr}.panda-player{padding:13px}.panda-callout{padding:22px}.panda-actions .button{width:100%}.panda-screen{min-height:175px}.panda-play svg{width:50px;height:50px}}
